@@ -1,12 +1,12 @@
 - Check that input file is a valid yaml file
-**- Code cleanup**
+- **Code cleanup**
 - Read file names from standard input
 - File input using @ syntax: inject multiple lines at once
 - Better examples/docs
-**- Inline file editing**
+- **Inline file editing**
 - New line should be assumed on insertion
 - Subcommands:
-**  - insert: insert new line(s) into file**
+  - **insert: insert new line(s) into file**
   - delete: delete an existing line from the file
   - replace: replace an existing line from the file
   - check: check that line matches a given regex
