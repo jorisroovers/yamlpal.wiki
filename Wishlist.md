@@ -4,6 +4,7 @@
 - File input using @ syntax: inject multiple lines at once
 - Better examples/docs
 - **Inline file editing**
+- **PyPi package**
 - New line should be assumed on insertion
 - Subcommands:
   - **insert: insert new line(s) into file**
