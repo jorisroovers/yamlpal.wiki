@@ -10,5 +10,7 @@
   - **insert: insert new line(s) into file**
   - delete: delete an existing line from the file
   - replace: replace an existing line from the file
+  - find: find a line in a file
   - check: check that line matches a given regex
+  
 
