@@ -3,30 +3,30 @@ We use this page to describe expected yamlpal behavior for commands that haven't
 # find
 ```bash
 # find should take a format string
-$ yamlpal find --format "%line %value %key" "bill-to/address/city"
+$ yamlpal find --format "%line %value %key" "bill-to/address/city" -f examples/sample1.yaml
 11: city : Royal Oak
 
-$ yamlpal find --format "%line:%literal" "bill-to/address/city"
+$ yamlpal find --format "%line:%literal" "bill-to/address/city" -f examples/sample1.yaml
 11:        city    : Royal Oak
 
 # Default format: "%key: value"
-$ yamlpal find "bill-to/address/city"
+$ yamlpal find "bill-to/address/city" -f examples/sample1.yaml
 city    : Royal Oak
 
 # format: "%literal"
-$ yamlpal find --literal "bill-to/address/city"
+$ yamlpal find --literal "bill-to/address/city" -f examples/sample1.yaml
         city    : Royal Oak
 
 # format: "%line"
-$ yamlpal find --line "bill-to/address/city"
+$ yamlpal find --line "bill-to/address/city" -f examples/sample1.yaml
 11
 
 # format: "%value"
-$ yamlpal find --value "bill-to/address/city"
+$ yamlpal find --value "bill-to/address/city" -f examples/sample1.yaml
 Royal Oak
 
 # finding blocks should also be possible, but this can be an improvement
-$ yamlpal find "bill-to/address"
+$ yamlpal find "bill-to/address" -f examples/sample1.yaml
 address:
     lines: |
         458 Walkman Dr.
