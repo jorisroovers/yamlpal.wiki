@@ -3,7 +3,7 @@
 - Read file names from standard input
 - File input using @ syntax: inject multiple lines at once
 - Better examples/docs
-- **Inline file editing**
+- ~~Inline file editing~~
 - **PyPi package**
 - New line should be assumed on insertion
 - Subcommands:
