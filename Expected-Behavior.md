@@ -1,4 +1,4 @@
-We use this page to describe expected yamlpal behavior for commands that haven't been implemented yet
+We use this page to describe expected yamlpal behavior for commands that haven't been implemented yet.
 
 # find
 ```bash
@@ -38,7 +38,7 @@ address:
 
 # check
 
-```
+```bash
 $ yamlpal check "bill-to/address/city" "Royal Oak" -f examples/sample1.yaml
 # return code is 0
 
