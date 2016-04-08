@@ -13,5 +13,7 @@
   - find: find a line in a file
      - support for finding in multiple files (similar to insert's support for multiple files)
   - check: check that line matches a given regex
-  
+
+- Support for working with lines that contain references (e.g.:  ship-to: *id001 in examples/sample1.yml).
+- Support for working with blocks (e.g. matching bill-to/address without further specification)
 
