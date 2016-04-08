@@ -6,7 +6,7 @@
 - ~~Inline file editing~~
 - **PyPi package**
 - New line should be assumed on insertion
-- Subcommands:
+- Subcommands ([expected behavior](/jorisroovers/yamlpal/wiki/Expected-Behavior))
   - **insert: insert new line(s) into file**
   - delete: delete an existing line from the file
   - replace: replace an existing line from the file
