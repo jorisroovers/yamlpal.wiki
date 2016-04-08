@@ -36,5 +36,31 @@ address:
     postal  : 48046
 ```
 
+# check
 
+```
+$ yamlpal check "bill-to/address/city" "Royal Oak" -f examples/sample1.yaml
+# return code is 0
 
+$ yamlpal check "bill-to/address/city" "([a-zA-Z]* ?)+" -f examples/sample1.yaml
+# matches "Royal Oak", return code is 0
+
+$ yamlpal check "bill-to/address/city" "[0-9]" -f examples/sample1.yaml
+# does not match, return code is 1
+ERROR: examples/sample1.yaml: "Royal Oak" does not match "[0-9]"
+
+$ yamlpal check --silent "bill-to/address/city" "[0-9]" -f examples/sample1.yaml
+# does not match, return code is 1, no output
+
+# It should take the same format string as find
+$ yamlpal check --format "%value" "bill-to/address/city" "Royal Oak" -f examples/sample1.yaml
+
+# With the same convenience parameters
+$ yamlpal check --value "bill-to/address/city" "Royal Oak" -f examples/sample1.yaml
+
+# Check whether key is present in block
+$ yamlpal check --has-key "bill-to/address" "city" -f examples/sample1.yaml
+
+# TODO check whether item is present in list
+$ yamlpal check --in-list "foo/bar" "regex in the list" -f examples/newsample.yaml
+```
