@@ -1,19 +1,21 @@
-# Releasing
+# Creating a Release #
+**Start by quickly reviewing this page so that you are aware of all steps.**
+# Prepare the code for release
+1. Bump the version number in ```yamlpal/__init__.py```
+2. Update the CHANGELOG.md
+3. Run tests
 
-
-# Start by quickly reviewing this page
-# Bump the version number in ```yamlpal/__init__.py```
-# Update the CHANGELOG.md
 # Test the build
 ```bash
 # remove any previous builds
 rm -rf dist/
 # check whether the builds work
 python setup.py sdist bdist_wheel
+# Now unzip the source distribution in ```dist/``` and check whether it contains all files
 ```
-# Unzip the source distribution in ```dist/``` and check whether it contains all files
 
-# Do a test upload to testpypi.python.org (check this blog for good overall instructions: http://peterdowns.com/posts/first-time-with-pypi.html)
+# Test upload to testpypi.python.org 
+Check this blog for good overall instructions: http://peterdowns.com/posts/first-time-with-pypi.html
 ```bash
 # remove any previous builds
 rm -rf dist/
@@ -95,3 +97,5 @@ git push --tags
 Go to the releases page and create a new release. Copy in changes from CHANGELOG.md
 
 # Bump version to dev
+1. Bump the version number in ```yamlpal/__init__.py```
+
