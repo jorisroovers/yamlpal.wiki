@@ -6,6 +6,8 @@
 - ~~Inline file editing~~
 - **PyPi package**
 - New line should be assumed on insertion
+- Each element should have a line_start and line_end associated with it, since some elements can be multiline strings, dictionaries or lists. This will allow more specific
+- new format string: type, returning string, list or dict
 - Subcommands ([expected behavior](/jorisroovers/yamlpal/wiki/Expected-Behavior))
   - ~~insert: insert new line(s) into file~~
   - delete: delete an existing line from the file
