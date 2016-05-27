@@ -6,7 +6,7 @@
 - ~~Inline file editing~~
 - **PyPi package**
 - New line should be assumed on insertion
-- Each element should have a line_start and line_end associated with it, since some elements can be multiline strings, dictionaries or lists. This will allow more specific
+- Each element should have a line_start and line_end associated with it, since some elements can be multiline strings, dictionaries or lists. This will allow printing and inserting into higher level constructs. The implementation to determine the line_end should just recursively iterate over all childeren and return the highest line number. Note that we will need to fix finding the endline for multiline string comments for this to fully work in each scenario.
 - new format string: type, returning string, list or dict
 - Subcommands ([expected behavior](/jorisroovers/yamlpal/wiki/Expected-Behavior))
   - ~~insert: insert new line(s) into file~~
