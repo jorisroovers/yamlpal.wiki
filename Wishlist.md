@@ -18,4 +18,7 @@
 
 - Support for working with lines that contain references (e.g.:  ship-to: *id001 in examples/sample1.yml).
 - Support for working with blocks (e.g. matching bill-to/address without further specification)
+- Parsing:
+   - Support more scalar types (other than string): float, int, etc. This is useful for printing and doing things like find.
+   - 
 
