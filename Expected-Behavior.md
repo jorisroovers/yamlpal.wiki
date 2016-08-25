@@ -59,8 +59,17 @@ $ yamlpal check --format "%value" "bill-to/address/city" "Royal Oak" -f examples
 $ yamlpal check --value "bill-to/address/city" "Royal Oak" -f examples/sample1.yaml
 
 # Check whether key is present in block
-$ yamlpal check --has-key "bill-to/address" "city" -f examples/sample1.yaml
+$ yamlpal check "bill-to/address" "has-key:city" -f examples/sample1.yaml
 
-# TODO check whether item is present in list
-$ yamlpal check --in-list "foo/bar" "regex in the list" -f examples/newsample.yaml
+# Check whether match is a list
+$ yamlpal check "type(foo/bar)" "list" -f examples/newsample.yaml
+
+# Check whether list contains value
+$ yamlpal check "contains(foo/bar)" "myvalue" -f examples/newsample.yaml
+
+# Check whether a list is of a certain length
+$ yamlpal check "length(foo/bar)" 5 -f examples/newsample.yaml
+
+# Check whether a dict has a key
+$ yamlpal check "has-key(foo/bar)" "mykey" -f examples/newsample.yaml
 ```
